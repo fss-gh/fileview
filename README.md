@@ -6,6 +6,10 @@
   <a href="https://github.com/BaseMetas/fileview/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/BaseMetas/fileview?style=flat-square"></a>
   <a href="https://hub.docker.com/r/basemetas/fileview/tags"><img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/basemetas/fileview"></a>
   <a href="https://github.com/BaseMetas/fileview/issues"><img src="https://img.shields.io/github/issues-closed/BaseMetas/fileview?style=flat-square" alt="closed issues"></a>
+  <p>
+    <a style="font-size:16px;font-weight:bold;" href="https://basemetas.com/" target="_blank">企业级高性能高可用方案</a> -  
+    <a style="font-size:16px;font-weight:bold;" href="https://mp.weixin.qq.com/s/NXJDCJt4zqHtUYE3k3G6cQ" target="_blank">体验官招募计划</a>
+  </p>
 </div>
 
 ## 特性
@@ -110,6 +114,12 @@ npm run dev
 ## 用户交流
 
 您可以使用 [Discussions](https://github.com/basemetas/fileview/discussions) 功能发起交流
+
+## 社区资源
+
+- [DzzOffice 文件预览插件](https://www.dzzoffice.com/index.php?mod=dzzmarket&op=view&mid=80) by [my1127angel](https://github.com/my1127angel)
+- [可道云文件预览插件](https://gitee.com/xh2002/kod-plugins/tree/xiaohu/kodbox-plugins/bmFileView) by [xh2002](https://gitee.com/xh2002)
+
 
 <!-- AGGREGATED_CONTRIBUTORS_START -->
 ## 所有贡献者
